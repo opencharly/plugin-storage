@@ -3,8 +3,8 @@ module github.com/opencharly/plugin-storage
 go 1.27.5
 
 require (
-	github.com/opencharly/sdk v0.2026360.249
-	github.com/opencharly/spec v0.2026360.201
+	github.com/opencharly/sdk v0.2026363.2322
+	github.com/opencharly/spec v0.2026364.140
 )
 
 require (
